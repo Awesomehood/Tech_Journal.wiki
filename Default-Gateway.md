@@ -1,0 +1,1 @@
+the default gateway serves as an access point or IP router that a networked computer uses to send information to a computer in another network or the internet. it is as the name suggests the gateway between network traffic. Without a default gateway no outside network traffic will be able to come into your network. It is how computers on different networks talk to each other.
