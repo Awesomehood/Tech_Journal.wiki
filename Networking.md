@@ -1,1 +1,1 @@
-Default Gateway
+[Default Gateway](https://github.com/Awesomehood/Tech_Journal/wiki/Default-Gateway)
