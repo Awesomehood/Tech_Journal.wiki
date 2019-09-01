@@ -1,0 +1,1 @@
+tracert, fully spelled, traceroute, is a command promt command used in networking to trace the flow of packets from the user to the desired ip.
