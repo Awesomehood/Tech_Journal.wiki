@@ -1,0 +1,1 @@
+Active Directory Domain Services is a server role in Windows Active Directory that allows admins to manage and store information about their network and the resources for that network.
