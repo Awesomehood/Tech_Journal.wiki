@@ -1,0 +1,1 @@
+A reverse lookup zone is used to lookup the domain name when supplied with an IP address. As forward lookup zones are converting name to IP, reverse lookup zones convert ip to name.
