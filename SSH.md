@@ -1,0 +1,1 @@
+SSH, also known as Secure (Socket) Shell, is a network protocol in which a user, most often system admins, can securely operate network services over an unsecured network. Most often used to remotely log in to computers and command-line remotely.
