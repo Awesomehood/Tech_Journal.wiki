@@ -1,0 +1,1 @@
+CentOS(spelled out Community Enterprise Operating System) is a free open source Linux distribution. It is an enterprise-quality operating system based on the source code of Red Hat Enterprise Linux (made by the same people). It is primarily used to power dedicated servers.
