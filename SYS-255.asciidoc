@@ -72,7 +72,7 @@ Items of Research
 5. get rid of that no good welcome config file
 > rm /etc/httpd/conf.d/welcome.conf
 6. Create new index, now i wanted to have fun with this so i looked up cool html tags
-_>echo "<marquee bgcolor="purple"><h1>william was here</h1></marquee>" > /var/www/html/index.html_
+>echo "<marquee bgcolor="purple"><h1>william was here</h1></marquee>" > /var/www/html/index.html_
 7. Install PHP
 > yum -y install php && systemctl restart httpd
 8.Make index.php in /var/www/html(which means in text editor), now i did my fun thing again so its not mandatory what i did
