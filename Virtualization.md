@@ -1,0 +1,1 @@
+Virtualization is the process of creating and running virtual instances of computer systems as they were actual hardware but they are completely virtual
