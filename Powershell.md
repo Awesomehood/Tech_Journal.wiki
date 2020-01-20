@@ -1,0 +1,1 @@
+PowerShell is a task automation and config management network made by Microsoft. It is a command line shell and scripting language. It on the .NET framework and is now open source and cross platform as PowerShell Core
