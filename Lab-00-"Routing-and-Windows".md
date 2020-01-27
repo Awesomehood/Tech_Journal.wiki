@@ -1,4 +1,6 @@
 1/19/20
+
+***
 Initial steps
 Make sure Network adapter 1 is set to LAN-william.atwood with the exception of fw01 which should have Network adapter 2 set to LAN-william.atwood
 Firewall
