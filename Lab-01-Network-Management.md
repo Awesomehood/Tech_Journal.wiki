@@ -15,4 +15,12 @@
 
 * restart SNMP ♻️ 
 ### nmon01
-`10.0.5.11`
+* IP: `10.0.5.11`
+* Standard Gateway and DNS settings for my network
+* Hostname: `nmon01-william`
+* add nmon01 to DNS
+* Create sudo user, disable root SSH
+* SSH via PuTTY from now on unless needed otherwise
+
+* `sudo yum install net-snmp-utils`
+* 
