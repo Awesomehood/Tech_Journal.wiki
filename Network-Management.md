@@ -8,7 +8,7 @@
 `reboot`
 
 ### Apache
-* Enter the following commands
+Enter the following commands
 
 `yum -y install httpd`
 
@@ -19,11 +19,11 @@
 `systemctl enable httpd`
 
 ### Repositories
-* Install epel and remi repositories
+Install epel and remi repositories
 
 `yum -y install epel-release`
 
-* Disable the PHP 5 repositories and enable the PHP 7.2 one
+Disable the PHP 5 repositories and enable the PHP 7.2 one
 
 `yum-config-manager --disable remi-php54`
 
