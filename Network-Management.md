@@ -23,7 +23,7 @@
 
 `yum -y install epel-release`
 
-*Disable the PHP 5 repositories and enable the PHP 7.2 one
+* Disable the PHP 5 repositories and enable the PHP 7.2 one
 
 `yum-config-manager --disable remi-php54`
 
