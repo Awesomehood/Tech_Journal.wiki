@@ -8,3 +8,6 @@
 `reboot`
 
 ### Apache
+* Enter the following commands
+
+`yum -y install httpd`
