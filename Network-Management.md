@@ -40,9 +40,128 @@ Enter your time zone
 
 `date.timezone = New_York`
 
-###MariaDB
+### MariaDB
 Install
 
 `yum --enablerepo=remi install mariadb-server`
 
 `systemctl start mariadb.service`
+
+`systemctl enable mariadb`
+
+`mysql_secure_installation`
+
+Say Y to questions brought up
+
+### Zabbix
+Login to the new MariaDB server you set up
+
+`mysql -u root -p`
+
+
+you can choose any name for your database name
+
+`Create database zabbixdatabase;`
+
+create a user and give privileges
+
+`create user 'username'@'localhost' identified BY 'password';`
+
+
+`grant all privileges on fosslinuxzabbix.* to zabbixuser@localhost ;`
+
+`flush privileges;`
+
+Add the zabbix repository
+
+`rpm -ivh https://repo.zabbix.com/zabbix/4.0/rhel/7/x86_64/zabbix-agent-4.0.17-1.el7.x86_64.rpm`
+
+Install Zabbix
+
+`yum install zabbix-server-mysql  zabbix-web-mysql zabbix-agent zabbix-get`
+
+### Zabbix configuration
+Config file
+
+`vim /etc/httpd/conf.d/zabbix.conf`
+
+find the following and change it to your time zone
+
+`php_value date.timezone`
+
+Make it so all the parameters match the following
+
+`php_value max_execution_time 300`
+
+`php_value memory_limit 128M`
+
+`php_value post_max_size 16M`
+
+`php_value upload_max_filesize 2M`
+
+`php_value max_input_time 300`
+
+`php_value max_input_vars 10000`
+
+`php_value always_populate_raw_post_data -1`
+
+`php_value date.timezone Australia/Sydney`
+
+Don't forget to restart HTTPD
+
+`systemctl restart httpd`
+
+Change directory to the zabbix directory, keep in mind the version of zabbix you installed, if it different than the one stated change the number
+
+`cd /usr/share/doc/zabbix-server-mysql-4.0.17/`
+
+Import the MySQL dump file
+
+`zcat create.sql.gz | mysql -u username -p databasename`
+
+Now we can modify the zabbix server config file
+
+`vim /etc/zabbix/zabbix_server.conf`
+
+Edit so it matches the following
+
+`DBHost=localhost`
+
+`DBName=databasename`
+
+`DBUser=username`
+
+`DBPassword=password`
+
+Restart Zabbix
+
+`systemctl status zabbix-server`
+
+Enable turn on at system boot
+
+`systemctl enable zabbix-server.service`
+
+modify firewall rules
+
+`firewall-cmd --add-service={http,https} --permanent`
+
+`firewall-cmd --add-port={10051/tcp,10050/tcp} --permanent`
+
+`firewall-cmd --reload`
+
+`systemctl restart httpd`
+
+### Zabbix Setup
+Go to web browser and go to http://10.0.5.11/zabbix
+
+Click next
+
+Make sure it says OK on all the pre-requisites
+
+Add database details, 0 is default port
+
+10050 is the port that you want, name is not mandatory
+
+after installation you should get a log in screen
+
+Default login is Username = admin, password = zabbix
