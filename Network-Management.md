@@ -228,3 +228,12 @@ add the ip address and the name of the host in your dns (web01-yourname)
 next, navigate to Templates > Link new templates, and choose Template OS Linux, then hit add and then add again
 
 ### Triggers
+1. Go to Configuration, hosts, select your hosts, then click on desired host -> triggers
+2. Set triggers, each system has the zabbix agent is down already built in, and for linux the HDD space is built in as well and it is 
+{web01:vfs.fs.size[/boot,pfree].last(0)}<80
+3.For windows it also was built in so we just copied and made a new trigger via the same process which was 
+{mgmt01-michael:vfs.fs.size[C:,pfree].last(0)}<X(space capacity)
+
+For the HDD, to test it
+
+fallocate -l 1gb -n test.txt (makes a 1gb size file known as test.txt)
