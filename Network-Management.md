@@ -165,3 +165,22 @@ Add database details, 0 is default port
 after installation you should get a log in screen
 
 Default login is Username = admin, password = zabbix
+
+### Zabbix Agents - Windows
+
+c:/zabbix/zabbix_agentd.exe --config c:/zabbix/zabbix_agentd.win.conf --install
+1. Make a folder in the C: drive called "zabbix"
+2. download desired zabbix agent at https://www.zabbix.com/download_agents 
+3. extract file to c:/zabbix/
+4. copy the contents from the config file into the bin file
+5. in a txt editor open zabbix_agentd_win.conf
+6. modify server line and hostname line
+ server=10.0.5.11
+Hostname=mgmt01-michael
+(Both are caps sensitive)
+7. Go to the directory in which zabbix was downloaded via cmd.
+8. run the command 
+zabbix_agentd.exe -c c:\zabbix\zabbix_agentd.conf --install
+followed by
+zabbix_agentd.exe --start
+9. Then you need to enable the service through the firewall by going to firewall and adding it as a verified service.
