@@ -167,8 +167,6 @@ after installation you should get a log in screen
 Default login is Username = admin, password = zabbix
 
 ### Zabbix Agents - Windows
-
-c:/zabbix/zabbix_agentd.exe --config c:/zabbix/zabbix_agentd.win.conf --install
 1. Make a folder in the C: drive called "zabbix"
 2. download desired zabbix agent at https://www.zabbix.com/download_agents 
 3. extract file to c:/zabbix/
