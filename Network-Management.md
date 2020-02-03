@@ -184,3 +184,47 @@ zabbix_agentd.exe -c c:\zabbix\zabbix_agentd.conf --install
 followed by
 zabbix_agentd.exe --start
 9. Then you need to enable the service through the firewall by going to firewall and adding it as a verified service.
+
+### Zabbix Agents - CentOS
+
+`yum update`
+
+`yum upgrade`
+
+Install Zabbix repo
+
+`rpm -ivh https://repo.zabbix.com/zabbix/4.0/rhel/7/x86_64/zabbix-agent-4.0.17-1.el7.x86_64.rpm`
+
+`yum install zabbix-agent`
+
+edit config file 
+
+`vim /etc/zabbix/zabbix_agentd.conf`
+
+Make sure this matches 
+
+Server= 10.0.5.11 (or wherever your zabbix server is)
+ServerActive= 10.0.5.11 (same as the server)
+Hostname=nmon01-yourname
+
+update firewall
+
+`firewall-cmd --add-port=10050/tcp --permanent`
+
+`firewall-cmd --reload`
+
+check if running
+
+`systemctl status zabbix-agent`
+
+Log into the zabbix server
+
+Configuration > Hosts > Create host to add your host
+
+Set your hostname, and group, say linux servers if you want
+
+add the ip address and the name of the host in your dns (web01-yourname)
+
+next, navigate to Templates > Link new templates, and choose Template OS Linux, then hit add and then add again
+
+### Triggers
