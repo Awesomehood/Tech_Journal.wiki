@@ -1,0 +1,1 @@
+CentOS 8 is the most recent release of the CentOS operating system made by the CentOS Project. It was released on September 24th, 2019 and has some cool new features such as Cockpit and TCP Networking Stack version 4.16 and now uses nftables as the default packet filtering framework.
