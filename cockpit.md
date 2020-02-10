@@ -1,0 +1,1 @@
+A very welcome addition to CentOS is an open source project called Cockpit which is a web interface for the remote administration of servers. Very user friendly, easy to set up and quite the useful server monitor.
