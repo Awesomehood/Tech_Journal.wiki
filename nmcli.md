@@ -1,0 +1,1 @@
+The command line cousin to our friendly neighborhood nmtui. nmcli or NetworkManager command line interface is a tool used for controlling NetworkManager, this is not any better or worse than any other nm tool, just another way to use it. 
