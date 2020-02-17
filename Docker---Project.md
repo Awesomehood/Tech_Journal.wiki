@@ -20,4 +20,6 @@
 
 * `docker-compose -f stack.yml up`
 
-*
+* then go to a browser and go to http://docker01-william:8080 
+
+* You've successfully set it all up! 
