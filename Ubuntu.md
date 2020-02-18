@@ -1,0 +1,1 @@
+Ubuntu is a free and open source Linux distribution based on Debian. It has three official versions: Server, Desktop, and Core. It is very popular distribution for beginners and is mostly used for personal computers but also used on servers.
