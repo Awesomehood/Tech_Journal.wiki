@@ -67,6 +67,9 @@ Create a directory for WordPress called my_wordpress with mkdir
 
 ***
 ### Items of research
+
 [Ubuntu](https://github.com/Awesomehood/Tech_Journal/wiki/Ubuntu)
+
 [Docker](https://github.com/Awesomehood/Tech_Journal/wiki/Docker)
+
 [apt](https://github.com/Awesomehood/Tech_Journal/wiki/apt)
