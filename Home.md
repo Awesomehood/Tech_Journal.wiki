@@ -6,4 +6,3 @@
 
 **Completed**
 * [SYS-255](https://github.com/Awesomehood/Tech_Journal/wiki/SYS-255)
-* [NET-215](https://github.com/Awesomehood/Tech_Journal/wiki/Net-215)
