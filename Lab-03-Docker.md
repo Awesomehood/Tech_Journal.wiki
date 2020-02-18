@@ -38,7 +38,35 @@ a lot quicker in ubuntu but not all in the same place like CentOS
 
 ### Test Docker
 
+`sudo systemctl status docker`
+
 `sudo usermod -aG docker desired_user`
 
 `docker run hello-world`
 
+### Docker & Networking
+Docker is pretty big on containers and we can test this out by using this 
+
+`docker run -d -P training/webapp python app.py`
+
+This will start the container and then run it in the background, give it an ID and publish all the exposed ports to random 
+
+Lets set up the networking settings with our firewall 
+
+`firewall-cmd --zone=public --permanent --add-port=327698/tcp`
+
+`firewall-cmd --reload`
+
+### Wordpress with Docker
+
+Create a directory for WordPress called my_wordpress with mkdir
+
+`mkdir my_wordpress`
+
+[this what my config file looks like](https://github.com/Awesomehood/Tech_Journal/blob/master/wordpress%20docker)
+
+***
+### Items of research
+[Ubuntu](https://github.com/Awesomehood/Tech_Journal/wiki/Ubuntu)
+[Docker](https://github.com/Awesomehood/Tech_Journal/wiki/Docker)
+[apt](https://github.com/Awesomehood/Tech_Journal/wiki/apt)
