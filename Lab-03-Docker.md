@@ -72,4 +72,4 @@ Create a directory for WordPress called my_wordpress with mkdir
 
 [Docker](https://github.com/Awesomehood/Tech_Journal/wiki/Docker)
 
-[apt](https://github.com/Awesomehood/Tech_Journal/wiki/apt)
+[container](https://github.com/Awesomehood/Tech_Journal/wiki/container)
