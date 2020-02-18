@@ -1,0 +1,1 @@
+A container is a function of Linux distributions that can contain (haha) applications in a way in which they are isolated from the host system they run on. This allows developers to package up all the parts needed for an application and ship them all out as one package. 
