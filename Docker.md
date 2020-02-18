@@ -1,0 +1,1 @@
+Docker is a tool that is designed to make it easier to create, deploy and run applications by using [containers](https://github.com/Awesomehood/Tech_Journal/wiki/container). Docker is open source and allows applications to use the same linux kernel as the system they are running on and only requires applications be shipped with things not already running on the host computer.
