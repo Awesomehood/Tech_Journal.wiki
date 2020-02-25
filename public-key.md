@@ -1,0 +1,1 @@
+Public Keys are part of asymmetric cryptography, which is a cryptographic system that uses pairs of keys: public keys which may be disseminated widely, and private keys which are known only to the owner.
