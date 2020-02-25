@@ -39,3 +39,6 @@ then finally I pushed the new changes to Github with process described above.
 Next, I went to docker01-william and pulled the repository to get the most updated version. Once that was done, I could added [this code](https://github.com/Awesomehood/Tech_Journal/blob/master/SYS265/linux/centos7/secure-ssh.sh) to `secure-ss.sh`. To use it I ran it with `bash secure-ssh.sh [username]`. What this does is create a user then copy the public key onto authorized keys in docker01, then you can go to web01 and ssh to docker01 without a password
 ***
 ### Items of research
+[Git](https://github.com/Awesomehood/Tech_Journal/wiki/git)
+[SSH](https://github.com/Awesomehood/Tech_Journal/wiki/ssh)
+[Public Key](https://github.com/Awesomehood/Tech_Journal/wiki/public-key)
