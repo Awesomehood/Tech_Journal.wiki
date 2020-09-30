@@ -26,4 +26,4 @@
 
 4. Connect Core servers to the router with Copper crossover
 
-5.
+5. 
