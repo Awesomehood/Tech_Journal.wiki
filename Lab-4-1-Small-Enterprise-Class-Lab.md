@@ -1,5 +1,7 @@
 [Subnet Table](https://imgur.com/a/63AMrYI)
 
+**Commands to remember**
+
 `enable`
 
 `config t`
@@ -13,3 +15,15 @@
 `no shutdown (VLAN 1)`
 
 `switchport access vlan x (interface range)`
+
+**Steps**
+
+1. Add your Router switch (Top)
+
+2. Add your North, South, and Data Center Core switches (Middle)
+
+3. Add your North, South, and Data Center Wing switches (Bottom)
+
+4. Connect Core servers to the router with Copper crossover
+
+5.
