@@ -1,0 +1,1 @@
+![Subnet table](https://imgur.com/a/63AMrYI)
