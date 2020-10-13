@@ -11,3 +11,4 @@ ip nat pool [name] [public ip] [public ip end range] netmask [255.0.0.0]
 access-list [#] permit [internal ip network] 0.0.0.255
 
 R1(config)#ip nat inside source list [#] pool [name] overload
+ 
