@@ -1,4 +1,4 @@
-### Static NAT
+### Static NAT 
 
 
 to configure the router set interfaces with the commands:
