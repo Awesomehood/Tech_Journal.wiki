@@ -1,6 +1,6 @@
 **Go one router at a time, rather than looking at all of them at once**
 
-in config t mode enter router bgp 3033 (or whatever the AS is)
+in config t mode enter router bgp 3033 (or whatever the AS is) to enter bgp config, it will show up as config-router
 
 **in (config-router)#:**
 
