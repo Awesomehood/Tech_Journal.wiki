@@ -22,3 +22,4 @@ this is done for each interface one each router not just each connected network
 
 `ip ospf message-digest-key 1 md5 {password}`
 
+`area 0 authentication message-digest`
