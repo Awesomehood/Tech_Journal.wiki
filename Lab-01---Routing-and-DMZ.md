@@ -2,6 +2,10 @@
 
 ### commands to remember for vyos 
 
+Always remember to set a description for your firewall or interface settings 
+
+`set interfaces ethernet eth0 description SEC350-WAN`
+
 `set system host-name <hostname>`
 
 `show interfaces`
