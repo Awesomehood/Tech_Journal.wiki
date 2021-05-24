@@ -35,3 +35,11 @@ Always remember to set a description for your firewall or interface settings
 `tail -f /var/log/messages`
 
 `logger -t test TESTFROMWEB01TOLOG01`
+
+### Web01 user commands
+
+`adduser username`
+
+`passwd username`
+
+`usermod -aG wheel username`
