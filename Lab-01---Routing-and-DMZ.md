@@ -43,3 +43,11 @@ Always remember to set a description for your firewall or interface settings
 `passwd username`
 
 `usermod -aG wheel username`
+
+### centOS firewall
+
+`firewall-cmd --add-port 80/tcp --permanent`
+
+`firewall-cmd --add-port 443/tcp --permanent`
+
+`firewall-cmd --reload`
