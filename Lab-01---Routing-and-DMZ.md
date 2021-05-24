@@ -4,6 +4,8 @@
 
 Always remember to set a description for your firewall or interface settings 
 
+`conf` to get to configure mode
+
 `set interfaces ethernet eth0 description SEC350-WAN`
 
 `set system host-name <hostname>`
@@ -30,6 +32,10 @@ Always remember to set a description for your firewall or interface settings
 
 `show nat source rule 10`
 
+## WEB01
+
+nmtui for networking
+ 
 ### Important log commands for Web01
 
 `tail -f /var/log/messages`
@@ -51,3 +57,5 @@ Always remember to set a description for your firewall or interface settings
 `firewall-cmd --add-port 443/tcp --permanent`
 
 `firewall-cmd --reload`
+
+#
