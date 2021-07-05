@@ -40,19 +40,39 @@ FW01
 
 ### FW-MGMT
 
-set nat source rule 10 description "NAT FROM MGMT TO LAN"
+`set nat source rule 10 description "NAT FROM MGMT TO LAN"`
 
-set nat source rule 10 outbound-interface eth0
+`set nat source rule 10 outbound-interface eth0`
 
-set nat source rule 10 source address 172.16.200.0/28
+`set nat source rule 10 source address 172.16.200.0/28`
 
-set nat source rule 10 translation address masquerade
+`set nat source rule 10 translation address masquerade`
 
-set service dns forwarding allow-from 172.16.200.0/28
+`set service dns forwarding allow-from 172.16.200.0/28`
 
-set service dns forwarding listen-address 172.16.200.2
+`set service dns forwarding listen-address 172.16.200.2`
 
-set system host-name fw-mgmt-william
+`set system host-name fw-mgmt-william`
 
-commit
-save
+`commit`
+
+`save`
+
+
+#Set a static route on FW01
+
+`set protocols static route 172.16.200.0/28 next-hop 172.16.150.3`
+
+`commit`
+
+`save`
+
+# Reconfigure logging on fw01
+
+`configure`
+
+`set system syslog host 172.16.200.10 facility authpriv level info`
+
+`commit`
+
+`save `
