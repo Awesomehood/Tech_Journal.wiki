@@ -2,7 +2,6 @@
 
 ## Course Journals
 **Current**
-* [SEC-350](https://github.com/Awesomehood/Tech_Journal/wiki/SEC-350)
 
 **Completed**
 * [SYS-255](https://github.com/Awesomehood/Tech_Journal/wiki/SYS-255)
