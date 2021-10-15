@@ -66,3 +66,4 @@ set high-availability vrrp group OPT interface eth2
 set high-availability vrrp group OPT virtual-address 10.0.6.1/24
 ```
 
+[config file](https://github.com/Awesomehood/Tech_Journal/blob/master/VyOS1.conf)
