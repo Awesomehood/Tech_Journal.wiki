@@ -68,3 +68,4 @@ set high-availability vrrp group OPT interface eth2
 set high-availability vrrp group OPT virtual-address 10.0.6.1/24
 set high-availability vrrp group OPT priority 50
 ```
+[Config file](https://github.com/Awesomehood/Tech_Journal/blob/master/VyOS2.conf)
