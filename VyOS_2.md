@@ -58,10 +58,13 @@ VRRP
 set high-availability vrrp group LAN vrid 10
 set high-availability vrrp group LAN interface eth1
 set high-availability vrrp group LAN virtual-address 10.0.5.1/24
+set high-availability vrrp group LAN priority 50
 set high-availability vrrp group wangroup18 vrid 168
 set high-availability vrrp group wangroup18 interface eth0
 set high-availability vrrp group wangroup18 virtual-address 10.0.17.118/24
+set high-availability vrrp group wangroup18 priority 50
 set high-availability vrrp group OPT vrid 20
 set high-availability vrrp group OPT interface eth2
 set high-availability vrrp group OPT virtual-address 10.0.6.1/24
+set high-availability vrrp group OPT priority 50
 ```
