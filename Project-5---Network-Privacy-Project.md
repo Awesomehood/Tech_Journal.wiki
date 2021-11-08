@@ -79,3 +79,7 @@ Here is the members screen where you can manage members and authorize new connec
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/e.PNG)
 * On the web console, you should be able to view that the system is trying to join the network
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/b4authorization.png)
+* To join the network, get verified with the ZeroTier address that you provided earlier and simply checking the box for the machine.
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/afterauthorization.png)
+* You should now be assigned an IP address on the ZeroTier Network.
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/f.PNG)
