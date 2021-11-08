@@ -1,3 +1,4 @@
+* [Demo Video]()
 
 ## References 
 [ZeroTier](https://www.zerotier.com/) is a free (with paid options) software that provides the abilities of a VPN and SD-WAN. 
@@ -22,7 +23,7 @@ There are two things that you need in order to set up your new network.
 1. A Zerotier account
 2. The Zerotier application on any devices you want to connect
 
-### Zerotier Accont
+### Zerotier Account
 * Go to https://www.zerotier.com/
 ![step1](https://user-images.githubusercontent.com/54726457/140671406-7232a0c8-4f8f-4c4f-b887-19091b12a9c3.png)
 
@@ -65,3 +66,7 @@ Here is the members screen where you can manage members and authorize new connec
 ![image](https://user-images.githubusercontent.com/54726457/140674767-dadb25d6-f396-427f-a605-6c9b24345cd4.png)
 
 * Enter the network ID of your network and you should added to the members list where you will need to be authenticated
+
+### Ubuntu Client Install
+* On the system you wish to add, download and install zerotier with `sudo curl -s https://install.zerotier.com | sudo bash`
+![https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/a.PNG]
