@@ -49,6 +49,19 @@ There are two things that you need in order to set up your new network.
 
 ![image](https://user-images.githubusercontent.com/54726457/140673067-3b819c2c-0478-488a-b15b-4b6859a0c1d3.png)
 
+Here is the members screen where you can manage members and authorize new connections, they will show up here if they try to connect to your network ID
+![image](https://user-images.githubusercontent.com/54726457/140673984-5f014bbd-24cd-455b-8d41-b27714ab68e8.png)
+
+
 ### Windows Client Install
 * On https://www.zerotier.com/download/ Choose the windows option 
-* 
+* This should download a windows installer file (.msi) which will run you through the install
+* If it is not already running, you can start the program from the start menu. 
+* **It will not open a window!** go to the task bar where your command center is and click on the logo 
+
+![image](https://user-images.githubusercontent.com/54726457/140674561-3fa0dbf8-a8e0-43b7-a100-e252f1a74511.png)
+
+* Open the control panel
+![image](https://user-images.githubusercontent.com/54726457/140674767-dadb25d6-f396-427f-a605-6c9b24345cd4.png)
+
+* Enter the network ID of your network and you should added to the members list where you will need to be authenticated
