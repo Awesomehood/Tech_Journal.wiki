@@ -17,3 +17,38 @@ For this project, we decided to go with ZeroTier, and research what we could do 
 ***
 
 # Build Procedures
+There are two things that you need in order to set up your new network.
+
+1. A Zerotier account
+2. The Zerotier application on any devices you want to connect
+
+### Zerotier Accont
+* Go to https://www.zerotier.com/
+![step1](https://user-images.githubusercontent.com/54726457/140671406-7232a0c8-4f8f-4c4f-b887-19091b12a9c3.png)
+
+* Go here to sign up with an account, where you can use whatever you want or sign in with Google, GitHub or Microsoft accounts.
+* Once you have a new account, you should be redirected to https://my.zerotier.com/ and if not go there now
+* The only tab you need to care about is the networks tab
+![image](https://user-images.githubusercontent.com/54726457/140671960-ffd89621-e36d-4624-bb11-212bfcb04c68.png)
+
+* Click on create a network, to create your network
+* It will immediately create it, then click on the network to start configuration
+![image](https://user-images.githubusercontent.com/54726457/140672133-357d8e2d-ea84-48ce-89f3-530c9e1e2f59.png)
+
+* Make sure to name your network something that is not what they give you, or you can leave it like that, it just might not be as helpful. 
+* Choose your access control type. The default setting is private and is recommended
+![image](https://user-images.githubusercontent.com/54726457/140672339-35b3fa4e-28df-4ee9-9887-76d05f09d926.png)
+
+* You do not need to change anything here if you do not want to, but you can change what ranges are automatically assigned to devices on your network, or make it manually assigned instead. Also, IPV6 addressing is an option here, as well as custom ranges for IPs. You can assign DNS information as well. 
+
+* Adding members to the network is the next step, if you have already installed the ZeroTier application you can add the ID of the user before the user joins the network, this is not the default way of doing so but is fine to do
+
+![image](https://user-images.githubusercontent.com/54726457/140672640-d5de818d-b414-4ad0-99d0-8aa7a5d66ee0.png)
+
+* The other way of having members join, which does involve the authorization part of ZeroTier is joining from the Client using the Network ID
+
+![image](https://user-images.githubusercontent.com/54726457/140673067-3b819c2c-0478-488a-b15b-4b6859a0c1d3.png)
+
+### Windows Client Install
+* On https://www.zerotier.com/download/ Choose the windows option 
+* 
