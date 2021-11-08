@@ -72,5 +72,9 @@ Here is the members screen where you can manage members and authorize new connec
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/b.PNG)
 * When it is finished installing, you should receive a confirmation and a ZeroTier address - note this for later.
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/a.PNG)
-* To establish a connection with the main server, you will need to obtain the network ID. Once you have this, enter it with the command `zerotier-cli join ################`, with the # symbols replaced with the network ID.
+* To establish a connection with the main server, you will need to obtain the network ID from the VPN admin or web client (if you have access to it). Enter it with the command `zerotier-cli join ################`, with the # symbols replaced with the network ID.
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/d.PNG)
+* Check to make sure that ZeroTier is properly configured with `ip a`, which should look similar to the image below. You will not have an IP address at this point because you have not been authorized to be added to the network.
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/e.PNG)
+* On the web console, you should be able to view that the system is trying to join the network
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/b4authorization.png)
