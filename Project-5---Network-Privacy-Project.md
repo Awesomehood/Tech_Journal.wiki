@@ -72,3 +72,5 @@ Here is the members screen where you can manage members and authorize new connec
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/b.PNG)
 * When it is finished installing, you should receive a confirmation and a ZeroTier address - note this for later.
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/a.PNG)
+* To establish a connection with the main server, you will need to obtain the network ID. Once you have this, enter it with the command `zerotier-cli join ################`, with the # symbols replaced with the network ID.
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/d.PNG)
