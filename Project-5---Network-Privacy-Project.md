@@ -70,3 +70,5 @@ Here is the members screen where you can manage members and authorize new connec
 ### Ubuntu Client Install
 * On the system you wish to add, download and install zerotier with `sudo curl -s https://install.zerotier.com | sudo bash`
 ![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/b.PNG)
+* When it is finished installing, you should receive a confirmation and a ZeroTier address - note this for later.
+![image](https://raw.githubusercontent.com/Awesomehood/Tech_Journal/master/NetworkPrivacyImages/a.PNG)
