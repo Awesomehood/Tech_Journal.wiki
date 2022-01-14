@@ -10,4 +10,4 @@
 
 **3rd Problem - my web pages are not very secure**
 
-* I have HTTP on my webpages and that is not the security standard of current times, among other further problems, not having the "S" in HTTPS seems like too big of a red flag if I wanted to keep my network and websites secure. The solution would be implementing HTTPS and using that instead.  
+* I have HTTP on my webpages and that is not the security standard of current times, among other further problems, not having the "S" in HTTPS seems like too big of a red flag if I wanted to keep my network and websites secure. The solution would be implementing HTTPS and using that instead.    
